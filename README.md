@@ -17,8 +17,8 @@ BCA graduate from Hyderabad, looking for **Data Analyst, Python Developer and We
 - **[Sales Dashboard](https://github.com/mohd20055sal-pixel/Sale_Dashboard)**: final-year project. Interactive sales dashboard plus a Flask API with data cleaning, ML endpoints and CSV, Excel and PDF export, built on 9,800 sales records.
 - **[Job Market Analyzer](https://github.com/mohd20055sal-pixel/Job_Market_Analyzer)**: finds the most demanded skills, roles and salaries in fresher job postings (sample data).
 - **[Cricket Stats Analysis](https://github.com/mohd20055sal-pixel/Cricket_Stats_Analysis)**: IPL-style analysis of team wins, toss impact, top batters and bowlers (simulated data).
-- **Online Store SQL**: SQL project with 4 tables and 12 business queries (JOINs, GROUP BY, window functions), built on sample data.
-
+- **[Online Store SQL](https://github.com/mohd20055sal-pixel/Online_Store_SQL)**: SQL project with 4 tables and 12 business queries (JOINs, GROUP BY, window functions), built on sample data.
+- 
 ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/mohd-faisal-57903730a)
 - Email: mohd20055sal@gmail.com
